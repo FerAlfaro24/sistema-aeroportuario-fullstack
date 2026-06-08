@@ -1,0 +1,19 @@
+{
+  "name": "aeropuerto-api",
+  "version": "1.0.0",
+  "description": "API REST para gestión de un aeropuerto usando Node.js, Express y SQLite nativo (node:sqlite)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start":    "node index.js",
+    "dev":      "node --watch index.js",
+    "createdb": "node scripts/createDatabase.js",
+    "seed":     "node scripts/seed.js"
+  },
+  "author": "Fernando Alfaro Montalvo & Isaías Emmanuel Poot Orlaineta",
+  "license": "ISC",
+  "dependencies": {
+    "cors":           "^2.8.5",
+    "express":        "^4.18.2"
+  }
+}
