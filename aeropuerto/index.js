@@ -3,7 +3,7 @@
 //  Materia  : Desarrollo de Aplicaciones con JS
 //  Escuela  : Universidad Autónoma del Carmen (UNACAR)
 //  Profesor : Jesus Alejandro Flores Hernandez
-//  Equipo   : Fernando Alfaro Montalvo / Isaías Emmanuel Poot Orlaineta
+//  Equipo   : Fernando Alfaro Montalvo / Isaías Emmanuel Poot Orlaineta / Gustavo Adolfo Morales Esparza
 // ================================================================
 
 import express from 'express';
@@ -40,5 +40,4 @@ app.use((req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`Servidor corriendo en http://localhost:${PORT}`);
-});
+    console.log(`Servidor corriendo en

@@ -15,6 +15,7 @@
 |----------------------------------------|-----------|-----------------------------|
 | Fernando Alfaro Montalvo               | 221204    | Frontend / Backend          |
 | Isaías Emmanuel Poot Orlaineta         | 180325    | Frontend / Backend          |
+| Gustavo Adolfo Morales Esparza         | 220292    | Frontend / Backend          |
 
 ---
 
@@ -180,5 +181,4 @@ Proyecto-Fresco/
 | Express v4           | Framework para la API REST                |
 | node:sqlite (nativo) | Base de datos SQLite sin dependencias     |
 | React v18            | Librería de interfaz de usuario           |
-| Vite v5              | Bundler y servidor de desarrollo          |
-| W3.CSS               | Estilos del frontend                      |
+| Vite v5              | Bundler y servidor de desarr
